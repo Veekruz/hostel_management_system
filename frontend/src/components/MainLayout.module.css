@@ -1,0 +1,18 @@
+.layoutWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f4f7f6;
+}
+
+.contentWrapper {
+  display: flex;
+  flex: 1;
+  overflow: hidden; /* Prevents whole page from scrolling, only the main area */
+}
+
+.mainArea {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto; /* Allows scrolling within the content area */
+}
