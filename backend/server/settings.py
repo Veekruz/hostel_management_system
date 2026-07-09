@@ -27,7 +27,15 @@ SECRET_KEY = 'django-insecure-pv+oo@vlyo17u9f#gao2!#p8p+g-ajps9kgioa^k&kw#dxy2!0
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+# ALLOWED_HOSTS = []
+
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'https://hostel-management-system-g0h6.onrender.com',
+    "https://hostel-frontend-cotk.onrender.com",
+    '.onrender.com'
+]
 
 
 # Application definition
